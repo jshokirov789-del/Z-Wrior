@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Z-Warrior | 2D Cartoon Post-Apocalyptic Brief</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <nav class="nav">
+      <div class="logo">Z-Warrior</div>
+      <div class="nav-links">
+        <a href="#themes">Themes</a>
+        <a href="#effects">Effects</a>
+        <a href="#audio">Audio</a>
+        <a href="#tech">Tech</a>
+        <a href="#uiux">UI/UX</a>
+        <a href="#deliverables">Deliverables</a>
+        <a href="#timeline">Timeline</a>
+      </div>
+    </nav>
+
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">2D Cartoon Post-Apocalyptic</p>
+        <h1>Stylized survival. Brutal world. Snappy controls.</h1>
+        <p class="hero-copy">
+          A scavenge-forward action game set across a shattered city, industrial factories,
+          deep bunkers, and a final lava reactor zone. This brief aligns visuals, audio,
+          UX, and performance targets into a clear production plan.
+        </p>
+        <div class="hero-actions">
+          <button class="primary" id="shakeBtn">Trigger Screen Shake</button>
+          <button class="ghost" id="lightToggle">Toggle Reactor Lights</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="reactor" id="reactor">
+          <div class="reactor-core"></div>
+          <div class="reactor-rings"></div>
+          <div class="explosion"></div>
+        </div>
+        <div class="status">
+          <div class="status-row">
+            <span>Zone</span>
+            <strong>Final Lava Reactor</strong>
+          </div>
+          <div class="status-row">
+            <span>Threat</span>
+            <strong>Boss Class: Titan Feral</strong>
+          </div>
+          <div class="status-row">
+            <span>Power</span>
+            <strong id="lightLevel">Lighting: Active</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="themes" class="section">
+      <div class="section-title">
+        <h2>Environment Themes</h2>
+        <p>Each zone is visually distinct with clear gameplay identity.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Destroyed City</h3>
+          <p>Collapsed towers, cracked streets, and makeshift fortifications with bright graffiti accents.</p>
+          <div class="tags">
+            <span class="tag">Vertical traversal</span>
+            <span class="tag">Sniper lanes</span>
+            <span class="tag">Loot density</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Industrial Factory</h3>
+          <p>Conveyor hazards, steam vents, heavy machinery, and chained-off toxic pools.</p>
+          <div class="tags">
+            <span class="tag">Hazard loops</span>
+            <span class="tag">Crusher traps</span>
+            <span class="tag">Alert waves</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Underground Bunker</h3>
+          <p>Claustrophobic corridors, security doors, and flickering emergency lights.</p>
+          <div class="tags">
+            <span class="tag">Tight combat</span>
+            <span class="tag">Keycard gates</span>
+            <span class="tag">Ambush spawns</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Final Lava Reactor Zone</h3>
+          <p>Heat distortion, molten channels, and high-contrast lighting for boss fights.</p>
+          <div class="tags">
+            <span class="tag">Boss arena</span>
+            <span class="tag">Environmental damage</span>
+            <span class="tag">Timed phases</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="effects" class="section">
+      <div class="section-title">
+        <h2>Effects & Combat Feedback</h2>
+        <p>Readable impact, fast enemy responses, and punchy clarity.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Explosion Particles</h3>
+          <p>Short-lived bursts with pooled particles and color-coded shockwaves.</p>
+          <ul class="clean">
+            <li>High-contrast silhouettes</li>
+            <li>Duration under 0.7s</li>
+            <li>Pooling with fixed size buckets</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Dynamic Lighting</h3>
+          <p>2D lights for danger zones and pickup reveals.</p>
+          <ul class="clean">
+            <li>Light falloff tuned per zone</li>
+            <li>Spec layers for reactive props</li>
+            <li>Disableable on low-end devices</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Screen Shake</h3>
+          <p>Triggered on heavy damage and boss slams with short bursts.</p>
+          <ul class="clean">
+            <li>Duration under 0.3s</li>
+            <li>Scale by impact size</li>
+            <li>Player settings slider</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="audio" class="section">
+      <div class="section-title">
+        <h2>Audio Design</h2>
+        <p>Layered ambience, readable combat, and punchy UI feedback.</p>
+      </div>
+      <div class="audio-grid">
+        <div class="audio-card">
+          <h3>Background Atmosphere</h3>
+          <p>Wind, debris hum, distant sirens.</p>
+        </div>
+        <div class="audio-card">
+          <h3>Boss Battle Score</h3>
+          <p>High-tempo percussion with synth pulses.</p>
+        </div>
+        <div class="audio-card">
+          <h3>Gunshot SFX</h3>
+          <p>Short tail, meaty impact, mild reverb.</p>
+        </div>
+        <div class="audio-card">
+          <h3>Explosion SFX</h3>
+          <p>Layered boom + debris crackle.</p>
+        </div>
+        <div class="audio-card">
+          <h3>Zombie Growls</h3>
+          <p>Pitch variations for enemy tiers.</p>
+        </div>
+        <div class="audio-card">
+          <h3>UI Clicks</h3>
+          <p>Clean, short, tactile.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tech" class="section">
+      <div class="section-title">
+        <h2>Technical Requirements</h2>
+        <p>Built for stable performance and offline operation.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Performance Targets</h3>
+          <ul class="clean">
+            <li>Fully offline play</li>
+            <li>Optimized draw calls</li>
+            <li>Object pooling system</li>
+            <li>No lag or FPS drops</li>
+            <li>Memory optimization for low devices</li>
+            <li>APK size under 200MB</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Build Strategy</h3>
+          <ul class="clean">
+            <li>Addressables for optional content</li>
+            <li>Sprite atlas batching</li>
+            <li>Audio compression per tier</li>
+            <li>Quality settings per device tier</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="uiux" class="section">
+      <div class="section-title">
+        <h2>UI/UX</h2>
+        <p>Simple, bold, and fast to read during combat.</p>
+      </div>
+      <div class="ui-grid">
+        <div class="ui-panel">
+          <h3>Main Menu</h3>
+          <div class="menu">
+            <button class="menu-btn">Start Game</button>
+            <button class="menu-btn">Settings</button>
+            <button class="menu-btn">Exit</button>
+          </div>
+        </div>
+        <div class="ui-panel">
+          <h3>Settings</h3>
+          <div class="settings">
+            <label class="toggle">
+              <input type="checkbox" id="musicToggle" checked />
+              <span>Music On/Off</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" id="sfxToggle" checked />
+              <span>Sound On/Off</span>
+            </label>
+            <label class="slider">
+              <span>Sensitivity</span>
+              <input type="range" id="sensitivity" min="1" max="10" value="6" />
+            </label>
+          </div>
+        </div>
+        <div class="ui-panel">
+          <h3>HUD Preview</h3>
+          <div class="hud">
+            <div class="hud-top">
+              <div class="health">
+                <span>HP</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+              <button class="pause">II</button>
+            </div>
+            <div class="hud-bottom">
+              <div class="ammo">
+                <strong>42</strong>
+                <span>Ammo</span>
+              </div>
+              <div class="grenades">
+                <strong>3</strong>
+                <span>Grenades</span>
+              </div>
+              <div class="hud-meta" id="hudMeta">Music: On | SFX: On | Sensitivity: 6</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deliverables" class="section">
+      <div class="section-title">
+        <h2>Deliverables</h2>
+        <p>What ships at the end of production.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <ul class="clean">
+            <li>Unity project source code</li>
+            <li>Optimized builds (Android APK / iOS build)</li>
+            <li>All assets licensed</li>
+            <li>Bug-free stable version</li>
+            <li>Documentation</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Offline Promise</h3>
+          <p>No ads by default. Optional ad layer only if needed, behind a project toggle.</p>
+          <p class="note">This brief is self-contained and uses no external assets.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="section-title">
+        <h2>Estimated Development Timeline</h2>
+        <p>14-week schedule with focused milestones.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-row">
+          <span>Pre-production</span>
+          <strong>2 weeks</strong>
+        </div>
+        <div class="timeline-row">
+          <span>Core mechanics</span>
+          <strong>3 weeks</strong>
+        </div>
+        <div class="timeline-row">
+          <span>Level design</span>
+          <strong>3 weeks</strong>
+        </div>
+        <div class="timeline-row">
+          <span>Boss & AI</span>
+          <strong>2 weeks</strong>
+        </div>
+        <div class="timeline-row">
+          <span>Polish & optimization</span>
+          <strong>2 weeks</strong>
+        </div>
+        <div class="timeline-row">
+          <span>Testing</span>
+          <strong>2 weeks</strong>
+        </div>
+        <div class="timeline-total">
+          <span>Total</span>
+          <strong>~14 weeks</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built for offline-first performance. Crisp visuals, tight loops, no compromise on clarity.</p>
+    <a href="#top" class="back">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
